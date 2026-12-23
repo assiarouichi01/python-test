@@ -2,11 +2,8 @@ print("Hello world" )
 print ("Name Assia")
 x=2+3
 print(x)
-print("<La boucle fait dix fois.")
-for i in range(10):
-    if x > 0:
-        x=float(input("Entrer le nombre: "))
-        print ("le nombre est positif.")
-    else:
-        print("le nombre est négatif") 
-print("Fin")
+for i in range(7):
+    print("Lavaleur de i est : ",i)
+arr =["Chat", "Loup", "Mosse", "Lion", "Monkey"]
+for i in range(len(arr)):
+    print("i vaut", i, "et vaut", arr[i])
